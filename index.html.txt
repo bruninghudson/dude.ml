@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>dude.ml — Guides for Dudes</title>
+  <meta name="description" content="dude.ml is a free guide hub for guys — breakups, confidence, sports, and real-life skills.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top-nav">
+    <div class="logo">dude.ml</div>
+    <nav>
+      <a href="#guides">Guides</a>
+      <a href="#topics">Topics</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Dude, you’re not alone.</h1>
+    <p>Breakups. Confidence. Sports. Life. This is a place for guys to learn, grow, and level up.</p>
+    <a href="#guides" class="btn-primary">Start reading guides</a>
+  </section>
+
+  <section id="guides" class="section">
+    <h2>Featured guides</h2>
+    <div class="cards">
+      <article class="card">
+        <h3>Handling a breakup</h3>
+        <p>How to deal with the emotions, stay grounded, and move forward in a healthy way.</p>
+      </article>
+      <article class="card">
+        <h3>Building real confidence</h3>
+        <p>Confidence without acting fake — habits, mindset, and small wins that stack.</p>
+      </article>
+      <article class="card">
+        <h3>Getting better at sports</h3>
+        <p>Practice structure, mindset, and how to actually improve instead of just “trying harder.”</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="topics" class="section section-alt">
+    <h2>Topics on dude.ml</h2>
+    <ul class="topics-list">
+      <li>Breakups & emotions</li>
+      <li>Confidence & self-respect</li>
+      <li>Sports & performance</li>
+      <li>Friendships & social skills</li>
+      <li>School & discipline</li>
+      <li>Health, style, and habits</li>
+    </ul>
+  </section>
+
+  <section id="about" class="section">
+    <h2>What is dude.ml?</h2>
+    <p>
+      dude.ml is a simple, honest guide hub for men and boys.  
+      No cringe, no fake flexing — just clear advice, written with respect.
+      It’s not a replacement for professionals, just a place to get perspective, ideas, and tools to grow.
+    </p>
+  </section>
+
+  <footer class="footer">
+    <p>dude.ml — guides for dudes who want to grow.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
